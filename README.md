@@ -2,15 +2,15 @@
   <img src="assets/profile/particle-morph.svg" alt="Partículas formando símbolos de código, rede neural, cubo cloud, chip de IA e chaves" width="760" />
 </p>
 
-# José Airton | Backend Python · AI Engineering · AWS
+# Airton Neto (José Airton) | Cloud Engineer · AWS · Terraform · Python
 
-**Construindo aplicações, integrações e experiências de aprendizado com engenharia de software, cloud e inteligência artificial.**
+**Construindo infraestrutura em nuvem, arquiteturas resilientes e automação com foco em Cloud Computing.**
 
-Sou desenvolvedor em formação, com foco em **Backend Python e APIs**, integração de modelos de IA e serviços AWS. Transformo meus estudos em projetos documentados, explorando arquitetura, testes, segurança, automação e decisões técnicas.
+Sou **Cloud Engineer** em formação prática, **AWS Certified Cloud Practitioner (Foundational)** e graduado no programa **AWS re/Start** (Escola da Nuvem). Transformo meus estudos em laboratórios e projetos documentados de infraestrutura como código (Terraform), segurança em camadas, monitoramento, FinOps e backend Python.
 
-Busco minha primeira oportunidade profissional em desenvolvimento Backend e sigo aprofundando minha atuação em **AI Application Engineering**.
+Busco oportunidades como **Cloud Engineer**, **Analista Cloud Júnior** ou **Analista de Suporte de TI**.
 
-[**Portfólio**](https://portfolio-airton-netto.pages.dev/) · [**LinkedIn**](https://www.linkedin.com/in/jose-airton-cloud) · [**Projetos no GitHub**](https://github.com/AirtonNettu?tab=repositories)
+[**Portfólio**](https://portfolio-airton-netto.pages.dev/) · [**Contato**](https://portfolio-airton-netto.pages.dev/contact) · [**E-mail**](mailto:joseairton.tech@outlook.com) · [**LinkedIn**](https://www.linkedin.com/in/jose-airton-cloud) · [**Credly**](https://www.credly.com/users/jose-airton-de-carvalho-neto/badges)
 
 ---
 
@@ -20,102 +20,106 @@ Busco minha primeira oportunidade profissional em desenvolvimento Backend e sigo
 <tr>
 <td width="50%" valign="top">
 
-### 🧠 [IA Engineer Academy](https://github.com/AirtonNettu/ai-engineering-academy-)
+### 🏗️ [Arquitetura de Alta Disponibilidade na AWS](https://github.com/AirtonNettu/aws-ha-web-arch)
 
-**Plataforma educacional open source em português.**
+**Infraestrutura como Código (Terraform) em 2 Zonas de Disponibilidade.**
 
-15 capítulos, 45 flashcards, quatro roadmaps e cinco diagramas interativos. Laboratórios no navegador para XOR, atenção e embeddings.
+VPC segmentada (`10.0.0.0/16`), Application Load Balancer, instâncias EC2 privadas com Docker + Nginx + Python, RDS PostgreSQL Multi-AZ, Security Groups em 3 camadas, alertas CloudWatch/SNS e validação prática de resiliência.
 
-**Stack:** React · TypeScript · Vite · Vitest · Playwright
+**Stack:** Terraform · AWS · Docker · Nginx · PostgreSQL 16
 
-[🌐 Plataforma](https://ai-engineering-academy-3cy.pages.dev/) · [📖 Código](https://github.com/AirtonNettu/ai-engineering-academy-) · [🤝 Contribuir](https://github.com/AirtonNettu/ai-engineering-academy-/blob/main/CONTRIBUTING.md)
+[📖 Repositório e arquitetura](https://github.com/AirtonNettu/aws-ha-web-arch) · [🌐 Estudo de caso](https://portfolio-airton-netto.pages.dev/projects/aws-ha-web-arch)
 
 </td>
 <td width="50%" valign="top">
 
-### ☁️ [AWS Cost Monitor](https://github.com/AirtonNettu/aws-cost-monitor)
+### 🌍 [CloudGeo 2.4 — AWS Global Infrastructure Explorer](https://github.com/AirtonNettu/cloudgeo)
 
-**FinOps com Python e interpretação assistida por IA.**
+**Explorador interativo da infraestrutura global da AWS em produção.**
 
-Projeto em evolução para coleta de custos com Boto3, análises determinísticas e relatórios interpretados por modelos de IA.
+Aplicação estática com catálogo governado (regiões, Local Zones e CloudFront PoPs), testes automatizados com Playwright e cabeçalhos defensivos validados.
 
-**Stack:** Python · AWS · Boto3 · FinOps · LLMs
+**Stack:** AWS Amplify · CloudFront · Cloudflare DNS · JavaScript · Playwright
 
-[📖 Explorar repositório](https://github.com/AirtonNettu/aws-cost-monitor)
+[🌐 Acessar aplicação](https://cloudgeo.joseairton.dev.br) · [📖 Repositório](https://github.com/AirtonNettu/cloudgeo)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### 🖥️ [Local-to-Cloud Diagnostic Gateway](https://github.com/AirtonNettu/Local-to-Cloud-Diagnostic-Gateway)
+### ☁️ [AWS Cost Monitor](https://github.com/AirtonNettu/aws-cost-monitor)
 
-**Diagnóstico local e sincronização com a nuvem.**
+**FinOps em Python com análise determinística e IA opcional.**
 
-Explora coleta offline, persistência, APIs e serviços AWS. Operação e dashboard seguem em evolução.
+Coleta de custos via Cost Explorer (`boto3`), cálculos auditáveis, histórico SQLite, dashboard Streamlit e relatórios com interpretação opcional via Ollama.
 
-**Stack:** Python · Windows · SQLite · APIs · AWS
+**Stack:** Python · AWS · Boto3 · FinOps · Streamlit · SQLite
 
-[📖 Explorar repositório](https://github.com/AirtonNettu/Local-to-Cloud-Diagnostic-Gateway)
+[📖 Explorar repositório](https://github.com/AirtonNettu/aws-cost-monitor) · [🌐 Estudo de caso](https://portfolio-airton-netto.pages.dev/projects/aws-cost-monitor)
 
 </td>
 <td width="50%" valign="top">
 
-### ⚙️ [Reusable AI Backend Architecture](https://github.com/AirtonNettu/reusable-ai-backend-architecture)
+### 🖥️ [Local-to-Cloud Diagnostic Gateway](https://github.com/AirtonNettu/Local-to-Cloud-Diagnostic-Gateway)
 
-**Infraestrutura reutilizável para aplicações de IA.**
+**Diagnóstico local-first e ingestão serverless na AWS.**
 
-AI Core e Gateway desacoplados, persistência PostgreSQL, segurança multilocatária e observabilidade. 159 testes aprovados no CI com PostgreSQL real.
+Agente em Python com persistência SQLite WAL, fila durável e sincronização idempotente com API Gateway, Lambda e DynamoDB.
 
-**Stack:** Python 3.13 · FastAPI · PostgreSQL 17 · Docker · OpenTelemetry
+**Stack:** Python · AWS Serverless · SQLite WAL · React / Vite
 
-[📖 Código e arquitetura](https://github.com/AirtonNettu/reusable-ai-backend-architecture) · [📘 Caderno técnico](https://github.com/AirtonNettu/reusable-ai-backend-architecture/blob/main/docs/caderno_tecnico.md)
+[📖 Explorar repositório](https://github.com/AirtonNettu/Local-to-Cloud-Diagnostic-Gateway) · [🌐 Estudo de caso](https://portfolio-airton-netto.pages.dev/projects/local-to-cloud-diagnostic-gateway)
 
 </td>
 </tr>
 </table>
 
+---
+
 ## 🧰 Stack e interesses técnicos
 
 <p align="left">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
   <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white" alt="AWS" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white" alt="Terraform" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
 </p>
 
-> 🎯 **Foco atual:** praticar Python, lógica de programação, funções e desenvolvimento Backend. IA aplicada e Cloud fazem parte da minha trajetória de aprendizado.
+> 🎯 **Foco atual:** Cloud Computing (AWS como plataforma principal e Google Cloud em estudo), Infraestrutura como Código (Terraform), redes, segurança defensiva e automação com Python.
 
 <details>
 <summary><strong>🔎 Ver tecnologias e práticas por área</strong></summary>
 
 | Área | Tecnologias e práticas |
 | --- | --- |
-| **Backend** | Python, FastAPI, APIs REST, HTTP, JSON, validação e testes |
-| **Engenharia de IA** | LLMs, Ollama, tokens, embeddings, RAG, MCP, agentes e avaliação — em aprofundamento |
-| **Cloud** | AWS, IAM, EC2, S3, Lambda, CloudWatch, redes e custos |
-| **Frontend** | React, TypeScript, Vite e interfaces responsivas |
-| **Qualidade e entrega** | Git, GitHub, CI/CD, GitHub Actions, Vitest, Playwright, documentação, requisitos e ADRs |
-| **Infraestrutura e segurança** | Linux, Docker, redes, troubleshooting e fundamentos de AppSec |
+| **Cloud & IaC** | AWS (VPC, ALB, EC2, RDS, IAM, S3, Lambda, CloudWatch, SNS, Cost Explorer), Terraform, Google Cloud (em estudo) |
+| **Infraestrutura & Segurança** | Linux, Docker, Nginx, redes, Security Groups, menor privilégio e fundamentos de AppSec |
+| **Backend & Automação** | Python, FastAPI, PostgreSQL, SQLite, APIs REST e testes automatizados |
+| **Qualidade & Entrega** | Git, GitHub, GitHub Actions, CI/CD, Playwright e documentação técnica |
 
 </details>
 
-Meu princípio de desenvolvimento: **usar IA para acelerar a implementação sem abrir mão da compreensão do código, dos testes e da revisão humana.**
+---
 
-## 🎓 Formação e aprendizado contínuo
+## 🎓 Formação e certificações
 
-- **AWS re/Start — Escola da Nuvem:** formação em andamento em cloud, Linux, redes, segurança, bancos de dados e Python.
-- **AWS Certified Cloud Practitioner:** preparação em andamento; certificação ainda não obtida.
-- **Desenvolvimento AI Native: Copilot, MCP, Agentes, Tasks e Skills — Rocketseat:** extensão concluída em outubro de 2026.
+- **AWS Certified Cloud Practitioner (Foundational):** certificação conquistada.
+- **AWS re/Start — Escola da Nuvem:** formação concluída em nuvem, Linux, redes, segurança, bancos de dados e Python.
+- **Certificado Profissional de Suporte em TI do Google:** em fase de conclusão.
+- **Desenvolvimento AI Native (Copilot, MCP, Agentes, Tasks e Skills) — Rocketseat:** concluído em 2026.
 - **Nano Course Engenharia de Software — FIAP:** concluído em 2026.
-- **Fundamentos de TI: Hardware e Software — Fundação Bradesco:** concluído em 2026.
 
-### 🏅 Credenciais e atividades AWS
+### 🏅 Certificação e badges AWS
 
 <p align="center">
+  <a href="https://www.credly.com/users/jose-airton-de-carvalho-neto/badges">
+    <img src="assets/badges/aws-certified-cloud-practitioner.png" width="140" alt="AWS Certified Cloud Practitioner — Foundational">
+  </a>
+  &nbsp;
   <a href="https://www.credly.com/badges/35032bd4-d155-4b30-8779-55abdfc6a6cc/public_url">
     <img src="assets/badges/aws-educate-storage.png" width="130" alt="AWS Educate Getting Started with Storage">
   </a>
@@ -137,16 +141,11 @@ Meu princípio de desenvolvimento: **usar IA para acelerar a implementação sem
   <img src="https://img.shields.io/badge/AWS_SimuLearn-Cloud_Practitioner_Trained-555A89?style=for-the-badge&logo=amazonwebservices&logoColor=white" alt="AWS SimuLearn Cloud Practitioner Trained">
 </p>
 
-<sub>As três etiquetas da segunda linha são representações gráficas temporárias; ainda faltam os links individuais de verificação. Treinamentos e atividades não equivalem a certificações AWS obtidas por exame.</sub>
-
-Membro da **AWS Educate Emerging Talent Community**.
-
 ---
 
-## 🤝 Vamos conectar?
+## 🤝 Contato
 
-Tenho interesse em colaborar em projetos open-source, trocar experiências técnicas e conhecer oportunidades de desenvolvimento Backend e Engenharia de IA.
-
-**[LinkedIn](https://www.linkedin.com/in/jose-airton-cloud)** · **[Portfólio](https://portfolio-airton-netto.pages.dev/)** · **[IA Engineer Academy](https://ai-engineering-academy-3cy.pages.dev/)**
-
-*Aprendizado contínuo, software verificável e evolução técnica documentada.*
+- **E-mail:** [joseairton.tech@outlook.com](mailto:joseairton.tech@outlook.com)
+- **Página de Contato:** [portfolio-airton-netto.pages.dev/contact](https://portfolio-airton-netto.pages.dev/contact)
+- **LinkedIn:** [linkedin.com/in/jose-airton-cloud](https://www.linkedin.com/in/jose-airton-cloud)
+- **Portfólio:** [portfolio-airton-netto.pages.dev](https://portfolio-airton-netto.pages.dev/)
