@@ -10,7 +10,7 @@ Sou **Cloud Engineer** em formação prática, **AWS Certified Cloud Practitione
 
 Busco oportunidades como **Cloud Engineer**, **Analista Cloud Júnior** ou **Analista de Suporte de TI**.
 
-[**Portfólio**](https://portfolio-airton-netto.pages.dev/) · [**Contato**](https://portfolio-airton-netto.pages.dev/contact) · [**E-mail**](mailto:joseairton.tech@outlook.com) · [**LinkedIn**](https://www.linkedin.com/in/jose-airton-cloud) · [**Credly**](https://www.credly.com/users/jose-airton-de-carvalho-neto/badges)
+[**Portfólio**](https://joseairton.dev.br/) · [**Contato**](https://joseairton.dev.br/contact) · [**E-mail**](mailto:joseairton.tech@outlook.com) · [**LinkedIn**](https://www.linkedin.com/in/jose-airton-cloud) · [**Credly**](https://www.credly.com/users/jose-airton-de-carvalho-neto/badges)
 
 ---
 
@@ -28,7 +28,7 @@ VPC segmentada (`10.0.0.0/16`), Application Load Balancer, instâncias EC2 priva
 
 **Stack:** Terraform · AWS · Docker · Nginx · PostgreSQL 16
 
-[📖 Repositório e arquitetura](https://github.com/AirtonNettu/aws-ha-web-arch) · [🌐 Estudo de caso](https://portfolio-airton-netto.pages.dev/projects/aws-ha-web-arch)
+[📖 Repositório e arquitetura](https://github.com/AirtonNettu/aws-ha-web-arch) · [🌐 Estudo de caso](https://joseairton.dev.br/projects/aws-ha-web-arch)
 
 </td>
 <td width="50%" valign="top">
@@ -56,7 +56,7 @@ Coleta de custos via Cost Explorer (`boto3`), cálculos auditáveis, histórico 
 
 **Stack:** Python · AWS · Boto3 · FinOps · Streamlit · SQLite
 
-[📖 Explorar repositório](https://github.com/AirtonNettu/aws-cost-monitor) · [🌐 Estudo de caso](https://portfolio-airton-netto.pages.dev/projects/aws-cost-monitor)
+[📖 Explorar repositório](https://github.com/AirtonNettu/aws-cost-monitor) · [🌐 Estudo de caso](https://joseairton.dev.br/projects/aws-cost-monitor)
 
 </td>
 <td width="50%" valign="top">
@@ -69,7 +69,7 @@ Agente em Python com persistência SQLite WAL, fila durável e sincronização i
 
 **Stack:** Python · AWS Serverless · SQLite WAL · React / Vite
 
-[📖 Explorar repositório](https://github.com/AirtonNettu/Local-to-Cloud-Diagnostic-Gateway) · [🌐 Estudo de caso](https://portfolio-airton-netto.pages.dev/projects/local-to-cloud-diagnostic-gateway)
+[📖 Explorar repositório](https://github.com/AirtonNettu/Local-to-Cloud-Diagnostic-Gateway) · [🌐 Estudo de caso](https://joseairton.dev.br/projects/local-to-cloud-diagnostic-gateway)
 
 </td>
 </tr>
@@ -146,6 +146,6 @@ Agente em Python com persistência SQLite WAL, fila durável e sincronização i
 ## 🤝 Contato
 
 - **E-mail:** [joseairton.tech@outlook.com](mailto:joseairton.tech@outlook.com)
-- **Página de Contato:** [portfolio-airton-netto.pages.dev/contact](https://portfolio-airton-netto.pages.dev/contact)
+- **Página de Contato:** [joseairton.dev.br/contact](https://joseairton.dev.br/contact)
 - **LinkedIn:** [linkedin.com/in/jose-airton-cloud](https://www.linkedin.com/in/jose-airton-cloud)
-- **Portfólio:** [portfolio-airton-netto.pages.dev](https://portfolio-airton-netto.pages.dev/)
+- **Portfólio:** [joseairton.dev.br](https://joseairton.dev.br/)
